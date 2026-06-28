@@ -1,6 +1,6 @@
-# Einstein's Game Pages
+# Nummery Pages
 
-Public GitHub Pages site for the Einstein's Game App Store links.
+Public GitHub Pages site for the Nummery App Store links.
 
 ## Purpose
 
