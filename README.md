@@ -31,16 +31,16 @@ Use GitHub Pages with **Source = GitHub Actions**.
 
 Expected site URLs after publishing:
 
-- `https://leontopodi.github.io/einsteins-game-pages/privacy/`
-- `https://leontopodi.github.io/einsteins-game-pages/support/`
+- `https://leontopodi.github.io/nummery-pages/privacy/`
+- `https://leontopodi.github.io/nummery-pages/support/`
 
 ## AdMob app-ads.txt
 
 AdMob verifies `app-ads.txt` from the root of the developer website hostname
 listed in Google Play Console. A GitHub Pages project URL such as
-`https://leontopodi.github.io/einsteins-game-pages/` publishes this file at:
+`https://leontopodi.github.io/nummery-pages/` publishes this file at:
 
-- `https://leontopodi.github.io/einsteins-game-pages/app-ads.txt`
+- `https://leontopodi.github.io/nummery-pages/app-ads.txt`
 
 That path is useful for checking the file content, but AdMob may instead crawl:
 
